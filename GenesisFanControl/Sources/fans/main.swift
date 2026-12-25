@@ -221,9 +221,9 @@ final class FansCLI {
           help                              This message
 
         NOTE
-          The current build uses a MOCK SMC backend — readings are synthetic
-          and `set` writes don't reach real hardware. Replace MockSMCService
-          with an IOKit AppleSMC implementation to drive real fans.
+          Readings and `set` go to this Mac's real SMC. Writing needs the
+          helper (installed from the app) or `sudo`. When the SMC cannot be
+          opened, readings are synthetic and `set` changes nothing.
         """
         print(text)
     }
