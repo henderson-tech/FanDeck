@@ -1,6 +1,6 @@
 # FanDeck — agent notes
 
-@README.md carries the overview, commands and repo map — this file is only the bites.
+`README.md` has the overview, commands and repo map; this file is only the bites.
 
 ## Non-obvious
 
@@ -16,8 +16,6 @@
   otherwise the GUI silently drives a stale daemon instead of showing the
   "Update Helper" banner.
 - Bun only — the `package.json` scripts are Bun scripts. No npm/pnpm/yarn.
-- The `fans help` text still claims a MOCK backend. It is stale; the CLI has used
-  `AppleSMCService` since `fans/main.swift:33`. Don't propagate the claim.
 
 ## Fan writes are real hardware
 
